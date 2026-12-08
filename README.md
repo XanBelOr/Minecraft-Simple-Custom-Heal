@@ -1,6 +1,11 @@
 # Minecraft-Simple-Custom-Heal
 Super simple custom heal library for Minecraft datapacks.
 
+# Versions
+Works on Minecraft Java **26.3** and the **26.4** snapshots (checked against 26.4 Pre-Release 1).
+
+26.3 changed the advancement file format: loot conditions now name themselves with `"type"` instead of `"condition"`, an advancement's `"player"` takes one condition (several go inside `minecraft:all_of`), and entity predicates use namespaced keys such as `"minecraft:effects"`. So this version no longer loads on 1.21.x. For 1.21.x, use commit `14dd088`.
+
 # How to use
 It's really simple!
 1. Make sure somewhere in your datapack's load function, you call `custom_heal:load` so the scores can be initialized
